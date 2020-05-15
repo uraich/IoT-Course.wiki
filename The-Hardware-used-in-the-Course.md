@@ -38,6 +38,6 @@ In the series of shields we can also find an LED chain with 7 addressable WS2812
 
 In addition to the temperature and humidity sensors we have a barometric pressure sensor, (which also allows to measure ambient temperature) the BMP180. With these 3 sensors we can construct a simple weather station. 
 
-DHT11 Temperature and Humidity Sensor  | SHT30 I2C Temperature and Humidity sensor | BMP180 Barometric Pressure Sensor 
+DHT11 Temperature and Humidity Sensor  | SHT30 I2C Temperature and Humidity Sensor | BMP180 Barometric Pressure Sensor 
 :-- | :--: | :--:
 ![Photo of the DHT11 shield](images/wemosDHT11.png) | ![Photo of the SHT30 shield](images/sht30.png) | ![Photo of the BMP180 shield](images/bmp180.png)
