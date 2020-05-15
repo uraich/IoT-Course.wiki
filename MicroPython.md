@@ -22,7 +22,7 @@ In the screen dump below I typed the command
 
 `help()`
 
-In this screen dump you see the first part of MicroPython's answer. 
+You see only the first part of MicroPython's answer. 
 
 ![save minicom help](images/minicomHelp.png)
 
