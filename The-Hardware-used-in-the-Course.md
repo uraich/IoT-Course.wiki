@@ -9,3 +9,4 @@
 * 3 UARTs, 12 bit ADC up to 18 channels, 8 bit DAC 
 
 Here is a photo of the board: 
+![Photo of the ESP32 CPU board](images/esp32)
