@@ -23,5 +23,8 @@ This board has no active elements but it connects sensor shields to the CPU boar
 ## Switches
 Two different types of switches are available as shields: a mechanical push button switch and a PIR sensor. 
 
-|Mechanical Switch | PIR sensor |
-|![Photo of the switch shield](images/button.png) | ![Photo of the PIR shield](images/pir.png) |
+dog | bird | cat
+:-- | :--: | --:
+foo | foo  | foo
+bar | bar  | bar
+baz | baz  | baz
