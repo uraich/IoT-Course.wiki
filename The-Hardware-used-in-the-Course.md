@@ -10,4 +10,4 @@
 
 Here is a photo of the board:
 
-![Photo of the ESP32 CPU board](images/esp32)
+![Photo of the ESP32 CPU board](images/esp32.png)
