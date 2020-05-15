@@ -14,3 +14,8 @@ Here is a photo of the board:
 
 For more details please read the data sheet: 
 [http://localhost/pub/UCC_Course_2020/TheHardware/esp32-wroom-32_datasheet_en.pdf](http://localhost/pub/UCC_Course_2020/TheHardware/esp32-wroom-32_datasheet_en.pdf)
+
+## The Base Board 
+This board has no active elements but it connects sensor shields to the CPU board. Like this the necessary connections are made in a Lego based manner by just plugging modules together without any further cable connections or soldering.
+ 
+![Photo of the triple base board](images/tripleBase.png)
