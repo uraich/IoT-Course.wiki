@@ -1,0 +1,1 @@
+Course on the Internet of Things at the University of Cape Coast, Ghana
