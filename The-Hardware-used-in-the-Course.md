@@ -25,4 +25,4 @@ Two different types of switches are available as shields: a mechanical push butt
 
 Mechanical Switch | PIR Sensor
 :-- | :--: 
-foo | foo  
+[Photo of the triple base board](images/tripleBase.png) | foo  
