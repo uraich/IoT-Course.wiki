@@ -40,4 +40,4 @@ In addition to the temperature and humidity sensors we have a barometric pressur
 
 DHT11 Temperature and Humidity Sensor  | SHT30 I2C Temperature and Humidity sensor | BMP180 Barometric Pressure Sensor 
 :-- | :--: | :--:
-![Photo of the DHT11 shield](images/wemosDht11.png) | ![Photo of the SHT30 shield](images/sht30.png) | ![Photo of the BMP180 shield](images/bmp180.png)
+![Photo of the DHT11 shield](images/wemosDHT11.png) | ![Photo of the SHT30 shield](images/sht30.png) | ![Photo of the BMP180 shield](images/bmp180.png)
