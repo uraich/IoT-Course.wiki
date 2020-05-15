@@ -3,7 +3,7 @@
 When trying to compile the ESP32 port of MicroPython on an Ubuntu-20.04 system I see the following error: 
 ![compilation error](images/compileError.png)
 
-As the message states we are running a version of `pyparsing` which is too recent for the ESP_IDF development environment and we must create a virtual environment for Python3 with an older version the `pyparsing`.
+As the message states we are running a version of `pyparsing` which is too recent for the ESP_IDF development environment and we must create a virtual environment for Python3 with an older version of `pyparsing`.
 
 This is how I did it:
 
