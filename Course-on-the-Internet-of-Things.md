@@ -1,0 +1,4 @@
+# Welcome to the IoT-Course wiki!
+## Introduction
+In 2013 we gave a course on Embedded Systems at the Department of Computer Science and Information Technology at the University of Cape Coast, Ghana. The course was based on the Raspberry Pi with C chosen as programming language. Already immediately after the course the idea came up to change the programming language to Python considered by many to be easier to learn.
+For the new course we also changed the underlying hardware to WeMos D1 mini cards using an Espressif ESP32 as a processor. The main reason for this change was cost. The total hardware cost should stay at ~ 30 US$ to make it affordable to students also in developing countries. 
