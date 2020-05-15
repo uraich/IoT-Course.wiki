@@ -41,3 +41,22 @@ In addition to the temperature and humidity sensors we have a barometric pressur
 DHT11 Temperature and Humidity Sensor  | SHT30 I2C Temperature and Humidity Sensor | BMP180 Barometric Pressure Sensor 
 :-- | :--: | :--:
 ![Photo of the DHT11 shield](images/wemosDHT11.png) | ![Photo of the SHT30 shield](images/sht30.png) | ![Photo of the BMP180 shield](images/bmp180.png)
+
+## Real Time Clock and Data Logging
+In order to store data taken with the environmental sensors we us a micro SD card supplied with the Real Time Clock and Data Logger card. With the Real Time Clock we cat get a time stamp telling is when the data have been taken. 
+
+![Photo of the RTC shield](images/rtc.png)
+
+## Displays 
+Of course we can transfer the measurement data to a PC over the Internet and use the plotting facilities on the PC to graphically show the data but it may sometimes be interesting to show the data also on the micro-controller without the need of an Internet access. This can be done with TFT screen sensors. The one we will use has a resolution of 128*128 pixels and text as well as simple pixel based graphics is possible with these devices. 
+
+![Photo of the TFT Display](images/tftScreen.png)
+
+## Motors
+You can also control differnt types of motors with the ESP32. To demonstrate this we use the motor controller shield. 
+
+![Photo of the Motor Controller](images/motorController.png)
+
+DC Motor  | Servo Motor | Stepping Motor
+:-- | :--: | :--:
+![Photo of the DC Motor](images/dcMotor.png) | ![Photo of the Servo Motor](images/servo.png) | ![Photo of the Stepping Motor](images/bmp180.png)
