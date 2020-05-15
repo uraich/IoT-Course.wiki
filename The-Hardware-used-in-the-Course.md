@@ -59,4 +59,4 @@ You can also control differnt types of motors with the ESP32. To demonstrate thi
 
 DC Motor  | Servo Motor | Stepping Motor
 :-- | :--: | :--:
-![Photo of the DC Motor](images/dcMotor.png) | ![Photo of the Servo Motor](images/servo.png) | ![Photo of the Stepping Motor](images/bmp180.png)
+![Photo of the DC Motor](images/dcMotor.png) | ![Photo of the Servo Motor](images/servo.png) | ![Photo of the Stepping Motor](images/stepping.png)
