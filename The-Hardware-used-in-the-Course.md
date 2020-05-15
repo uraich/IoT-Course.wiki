@@ -26,3 +26,18 @@ Two different types of switches are available as shields: a mechanical push butt
 Mechanical Switch | PIR Sensor
 :-- | :--: 
 ![Photo of the button shield](images/button.png) | ![Photo of the PIR shield](images/pir.png)
+
+## LEDs
+On the CPU card there is a user programmable LED which is used in the exercise on LEDs. This is a simple, single color (blue) LED.
+In the series of shields we can also find an LED chain with 7 addressable WS2812 RGB LEDs.
+
+![Photo of the LED shield](images/leds.png)
+
+## Temperature and Humidity Sensors and Barometric Pressure Sensor 
+ There are several different environmental sensors of which we will use the DHT11 and the SHT30 temperature and humidity sensors. We work with both sensors in different exercises because these shields use quite different communication protocols which we want to study.
+
+In addition to the temperature and humidity sensors we have a barometric pressure sensor, (which also allows to measure ambient temperature) the BMP180. With these 3 sensors we can construct a simple weather station. 
+
+DHT11 Temperature and Humidity Sensor  | SHT30 I2C Temperature and Humidity sensor | BMP180 Barometric Pressure Sensor 
+:-- | :--: 
+![Photo of the DHT11 shield](images/wemosDht11.png) | ![Photo of the SHT30 shield](images/sht30.png) | ![Photo of the BMP180 shield](images/bmp180.png)
