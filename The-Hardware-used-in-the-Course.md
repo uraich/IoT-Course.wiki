@@ -1,7 +1,7 @@
 # The Hardware 
 ## The CPU card  
 
-* The CPU card features an Espressif ESP32-wroom-32 with
+The CPU card features an Espressif ESP32-wroom-32 with
 * 2 low-powerXtensa®32-bitLX6microprocessors
 * 520 KB of on-chip SRAM for data and instructions
 * 4 MB of SPI flash
