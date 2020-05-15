@@ -9,3 +9,24 @@ n order to connect to the ESP32 we need a serial terminal emulator like minicom,
 Here I give you an example how to configure minicom for use with MicroPython on the ESP32. First you must start minicom as root with the option "-s": 
 
 `minicom -s`
+
+![minicom configuration](images/minicomConfig.png)
+
+Then you can save these settings as default when starting _minicom_. 
+
+![save minicom configuration](images/minicomSave.png)
+
+Finally you can start _minicom_ normally without any options and you will see that MicroPython says "hello" with its characteristic prompt: ">>>".
+
+In the screen dump below I typed the command
+
+`help()`
+
+In this screen dump you see the first part of MicroPython's answer. 
+
+![save minicom help](images/minicomHelp.png)
+
+Now you can interact with MicroPython through its Read, Evaluate, Print Loop (REPL). Here a simple example: 
+
+![first MicroPython session](images/pythonFirstSession.png)
+
