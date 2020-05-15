@@ -8,18 +8,18 @@ As the message states we are running a version of `pyparsing` which is too recen
 This is how I did it:
 
 First I created a directory ~/pythonEnvironments in my home directory.
-Then I created a virtual environment mp_env for MicroPython compilation:
+In ~/pythonEnvironments I created a virtual environment mp_env for MicroPython compilation:
 
-python3 -m venv mp_env
+`python3 -m venv mp_env`
 
 Once the environment is created you can activate it:
 
-source mp_env/bin/activate
+`source mp_env/bin/activate`
 
 In your new environment you can use pip to load the modules you need with the correct version numbers:
 
-pip3 install pyparsing==2.3.1
-pip3 install pyserial
+`pip3 install pyparsing==2.3.1`
+`pip3 install pyserial`
 
 If pip is not installed, install it with `sudo apt install pip3`
 
