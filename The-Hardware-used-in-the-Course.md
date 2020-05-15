@@ -25,4 +25,4 @@ Two different types of switches are available as shields: a mechanical push butt
 
 Mechanical Switch | PIR Sensor
 :-- | :--: 
-kjash | foo  
+![Photo of the button shield](images/button.png) | ![Photo of the PIR shield](images/pir.png)
