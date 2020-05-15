@@ -19,3 +19,8 @@ For more details please read the data sheet:
 This board has no active elements but it connects sensor shields to the CPU board. Like this the necessary connections are made in a Lego based manner by just plugging modules together without any further cable connections or soldering.
  
 ![Photo of the triple base board](images/tripleBase.png)
+
+## Switches
+Two different types of switches are available as shields: a mechanical push button switch and a PIR sensor. 
+Mechanical Switch | PIR sensor
+![Photo of the switch shield](images/button.png) | ![Photo of the PIR shield](images/pir.png)
