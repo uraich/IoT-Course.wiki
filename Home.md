@@ -1,6 +1,10 @@
 # Welcome to the IoT-Course wiki!
 ## Introduction
-In 2017 we gave a course on Embedded Systems at the Department of Computer Science and Information Technology, University of Cape Coast, Ghana. The course was based on the Raspberry Pi with C chosen as programming language. Already immediately after the course the idea came up to change the programming language to Python considered by many to be easier to learn.
+In 2017 we gave a course on Embedded Systems at the Department of Computer Science and Information Technology, University of Cape Coast, Ghana. Here is a link to the course material:
+
+https://afnog.iotworkshop.africa/do/view/UCC_Course/WebHome
+
+The course was based on the Raspberry Pi with C chosen as programming language. Already immediately after the course the idea came up to change the programming language to Python considered by many to be easier to learn.
 For the new course we also changed the underlying hardware to WeMos D1 mini cards using an Espressif ESP32 as a processor. The main reason for this change was cost. The total hardware cost should stay at ~ 30 US$ to make it affordable to students also in developing countries. 
 ## The Internet of Things
 The **I**nternet **o**f **T**hings or **IoT** for short is one of the major subjects in computer science these days. Micro-controllers with Internet access can be bought for a few Dollars and these devices are powerful enough to even run a (Micro) Python interpreter locally. In addition they have all the interfaces needed to access many types of sensors needed for IoT work. These include GPIO, I2C, I2S, SPI etc.
