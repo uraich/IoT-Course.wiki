@@ -1,0 +1,5 @@
+# Accessing the (Micro)Python Interpreter
+ MicroPython implements the Python 3.4 syntax. It is Open Source and can be downloaded from its github repository. There are versions for different kinds of processors and descriptions on how to build and flash the interpreter. The ESP32 port is based on the ESP-IDF development environment provided by Espressif, the company behind the ESP processors. They also provide the xtensa-esp32-elf-gcc cross compiler and associated libraries. Going into details on how we built the interpreter would go beyond the limits of what this course can teach. Let's suppose that the interpreter in already installed in the ESP32 flash and ready to run.
+
+Details about MicroPython is found in its [documentation](https://docs.micropython.org/en/latest/index.html), which has a chapter dedicated to ESP32 [https://docs.micropython.org/en/latest/esp32/quickref.html](functionality). 
+For convenience a MicroPython firmware binary as well as the scripts needed to erase the ESP32 flash and to program it with the firmware included in the repository.
