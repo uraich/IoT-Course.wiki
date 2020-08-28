@@ -23,3 +23,8 @@ Only Pin D2 or GPIO 21 is actually used and as you can tell from the instantiati
 Here is a photo of the device:
  
 ![Photo of the ublox neo 6m GPS receiver](images/gps.png)
+
+## Reading NMEA sentences with the ESP32
+
+Once the connection is made and the UART instantiated all you need is an endless loop to read the UART line by line. This is what you will see if you print the result:
+![NMEA messages](images/gpsdata.png)
