@@ -60,6 +60,7 @@ ublox provides a Windows application for its GPS receivers named u-center which 
 Finally we must figure out to which Windows com port our USB to serial adapter corresponds to. Looking at ~/.wine/dosdevices shows that /dev/ttyUSB0 is mapped to com33.
  
 ![com port](images/dosdevices.png)
+
  ublox GPS receivers use 2 different protocols
 
 * the NMEA protocol
