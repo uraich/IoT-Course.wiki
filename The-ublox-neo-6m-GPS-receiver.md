@@ -83,8 +83,8 @@ Check the gpsd documentation and in particular INSTALL.adoc and build.adoc in th
 
 Once installed we first make sure that the daemon is not already running:
 
-_systemctl stop gpsd_
-_systemctl stop gpsd.socket _
+_systemctl_ _stop_  _gpsd_
+_systemctl_ _stop_ _gpsd.socket_
 
 To check that the GPS receiver is sending data we can check with gpscat:
 
