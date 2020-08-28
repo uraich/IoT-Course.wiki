@@ -101,3 +101,26 @@ _gpspipe -r_
 
 This time the NMEA sentences are not picked up from the USB to serial converted but from the TCP/IP port 2947 where gpsd provides information to its clients.
 
+![gpspipe](images/gpspipe.png)
+
+Now that we know that gpsd is working normally we can start gspmon which extracts basic GPS information like latitude, longitude, altitude and time and some information about the satellites seen. 
+![gpsmon](images/gpsmon.png)
+
+Finally we run xgps to give us a graphical representation of the satellites in the sky. 
+![xgps](images/xgps.png)
+Showing GPS position information on a map
+
+There is a nice tutorial from the Linux journal describing how to use gpsd when taking GPS information from a mobile phone:
+
+* https://www.linux-magazine.com/Issues/2018/210/Tutorial-gpsd#article_f2
+* https://www.linux-magazine.com/Issues/2018/210/Tutorial-gpsd/(offset)/3#article_i3 
+
+What we will try to do is taking the data from the ublox neo 6M connected to the PC through the USB to serial connection instead of using the mobile phone.
+
+The strategy will be this:
+
+* Get the GPS data from the neo 6M connected through a USB to serial adapter to the PC and send the information to gpsd
+* Run gpspipe or gpsmon to verify that the data are seen.
+* Send the data to OpenStreetView and display them in marble. This is done with the map.qml file described in the second part of the tutorial 
+
+Following the tutorial step by step here is a screen dump of the result: 
