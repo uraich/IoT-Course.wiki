@@ -70,3 +70,34 @@ As mentioned above, the standard baud rate on the ublox neo 6M is 9600 baud, whi
 u-center allows you to change the baud rate (I selected 115200 baud, which I also use to communicate with the ESP32) and to save this change in battery backed up RAM such that it can be recovered when the receiver is restarted after a power down.
 
 Here is a screen dump of the running u-center application: 
+![ublox u-center](images/u-center.png)
+
+gpsd
+
+While u-center is a Windows application and can only be run on Linux through Windows emulation, there is also a GPS suite that runs natively on Linux named gpsd.
+
+The GPS daemon gpsd connects to a GPS receiver and provides its data to clients over a TCP connection.You can find it on https://gpsd.gitlab.io/gpsd/index.html.
+__
+Check the gpsd documentation and in particular INSTALL.adoc and build.adoc in the source repository for information on how to build and install gpsd.
+
+Once installed we first make sure that the daemon is not already running:
+
+_systemctl stop gpsd_
+_systemctl stop gpsd.socket _
+
+To check that the GPS receiver is sending data we can check with gpscat:
+
+_gpscat -s 115200 /dev/ttyUSB0 _
+
+![gpscat](images/gpscat.png)
+
+ Then we can run gpsd as a foreground process (-N), specify the baud rate (-s 115200) and the serial port to which the neo 6M is connected (/dev/ttyUSB0):
+
+_gpsd -N -s 115200 /dev/ttyUSB0_
+
+Once the daemon is running we use gpspipe to see the NMEA sentences on the console:
+
+_gpspipe -r_
+
+This time the NMEA sentences are not picked up from the USB to serial converted but from the TCP/IP port 2947 where gpsd provides information to its clients.
+
