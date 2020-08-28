@@ -48,4 +48,12 @@ Pin no on the USB to serial converter |	Label |	Connection on GPS receiver
 4|Vcc|3.3V
 5|CTS| nc
 6|GND| GND
-Gnd | Gnd
+
+If you now communicate with the USB to serial adapter on /dev/ttyUSB0 with a terminal emulator like minicom or gtkterm running on 9600 baud you should see NMEA messages sent be the GPS receiver. 
+![NMEA on PC](images/nmeaPC.png)
+ublox u-center
+
+ublox provides a Windows application for its GPS receivers named u-center which you can download from https://www.u-blox.com/en/product/u-center. Its user guide can be found at https://www.u-blox.com/sites/default/files/u-center_Userguide_%28UBX-13005250%29.pdf. It is possible to run this application on Linux using the Windows emulator wine. u-center allows you to connect to a Windows com port in order to communicate with the receiver. When running the u-center installation you will get the executable in
+~/.wine/drive_c/Program Files (x86)/u-blox/u-center_v20.06.01
+
+Finally we must figure out to which Windows com port our USB to serial adapter corresponds to. Looking at ~/.wine/dosdevices shows that /dev/ttyUSB0 is mapped to com33. 
