@@ -21,3 +21,4 @@ Gnd | Gnd
 Only Pin D2 or GPIO 21 is actually used and as you can tell from the instantiation of UART2 shown above the Neo 6M receiver communicates on 9600 baud.
 
 Here is a photo of the device: 
+![Photo of the SSD1306 display](images/ssd1306.png)
