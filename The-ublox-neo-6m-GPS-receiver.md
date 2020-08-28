@@ -89,7 +89,7 @@ _systemctl_ _stop_ _gpsd.socket_
 
 To check that the GPS receiver is sending data we can check with gpscat:
 
-_gpscat_ _-s_ _115200_ _/dev/ttyUSB0 _
+_gpscat -s 115200 /dev/ttyUSB0_
 
 ![gpscat](images/gpscat.png)
 
