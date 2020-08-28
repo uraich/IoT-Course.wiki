@@ -108,12 +108,13 @@ Now that we know that gpsd is working normally we can start gspmon which extract
 
 Finally we run xgps to give us a graphical representation of the satellites in the sky. 
 ![xgps](images/xgps.png)
-Showing GPS position information on a map
+
+## Showing GPS position information on a map
 
 There is a nice tutorial from the Linux journal describing how to use gpsd when taking GPS information from a mobile phone:
 
-* https://www.linux-magazine.com/Issues/2018/210/Tutorial-gpsd#article_f2
-* https://www.linux-magazine.com/Issues/2018/210/Tutorial-gpsd/(offset)/3#article_i3 
+* [https://www.linux-magazine.com/Issues/2018/210/Tutorial-gpsd#article_f2](https://www.linux-magazine.com/Issues/2018/210/Tutorial-gpsd#article_f2)
+* [https://www.linux-magazine.com/Issues/2018/210/Tutorial-gpsd/(offset)/3#article_i3 ](https://www.linux-magazine.com/Issues/2018/210/Tutorial-gpsd/(offset)/3#article_i3 )
 
 What we will try to do is taking the data from the ublox neo 6M connected to the PC through the USB to serial connection instead of using the mobile phone.
 
@@ -124,3 +125,18 @@ The strategy will be this:
 * Send the data to OpenStreetView and display them in marble. This is done with the map.qml file described in the second part of the tutorial 
 
 Following the tutorial step by step here is a screen dump of the result: 
+![map](images/gpsmap.png)
+
+## Getting NMEA information for gpsd from the ESP32
+
+gpsd does not only allow reading GPS information from the serial line but it can also get this information from a TCP of UDP socket. It should therefore be possible to keep the ublox neo M6 connected to the ESP32 and write a simple TCP server (named ser2tcpServer.py. I use port 29998 for this server) which listens to a connection request from gpsd and then reads NMEA sentences from the ESP32 UART and transfers them to gpsd over the TCP socket. To get things to work we must:
+
+* start the ser2tcpServer.py (on the ESP32)
+* start gpsd with tcp://IP_OF_ESP32:29998 
+
+Now you can run gpspipe -r to see the NMEA messages transferred or gpsmon to get them decoded.
+Finally you pipe the messages from gpsd back into a socket with
+
+_gpspipe -r | nc -l 29999_
+
+from where they are picked up by map.qml. The result will be the same map as shown above but the GPS source has been shifted from the PC serial port to the ESP32. 
