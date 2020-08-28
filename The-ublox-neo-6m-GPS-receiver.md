@@ -29,6 +29,7 @@ Here is a photo of the device:
 Once the connection is made and the UART instantiated all you need is an endless loop to read the UART line by line. This is what you will see if you print the result:
 
 ![NMEA messages](images/gpsdata.png)
+
 These are sentences of the [NMEA protocol](http://aprs.gids.nl/nmea/). You will need a parser that extracts the relevant information from these messages. It is not too difficult to write such a parser yourself but why do you want to do it if the job has already be done for you? In fact Peter Hinch has a github repository with gps drivers containing all you need:
 
 [https://github.com/peterhinch/micropython-async/tree/master/gps](https://github.com/peterhinch/micropython-async/tree/master/gps)
@@ -53,7 +54,19 @@ If you now communicate with the USB to serial adapter on /dev/ttyUSB0 with a ter
 ![NMEA on PC](images/nmeaPC.png)
 ublox u-center
 
-ublox provides a Windows application for its GPS receivers named u-center which you can download from https://www.u-blox.com/en/product/u-center. Its user guide can be found at https://www.u-blox.com/sites/default/files/u-center_Userguide_%28UBX-13005250%29.pdf. It is possible to run this application on Linux using the Windows emulator wine. u-center allows you to connect to a Windows com port in order to communicate with the receiver. When running the u-center installation you will get the executable in
+ublox provides a Windows application for its GPS receivers named u-center which you can download from [https://www.u-blox.com/en/product/u-center](https://www.u-blox.com/en/product/u-center). Its user guide can be found at [https://www.u-blox.com/sites/default/files/u-center_Userguide_%28UBX-13005250%29.pdf](https://www.u-blox.com/sites/default/files/u-center_Userguide_%28UBX-13005250%29.pdf). It is possible to run this application on Linux using the Windows emulator wine. u-center allows you to connect to a Windows com port in order to communicate with the receiver. When running the u-center installation you will get the executable in
 ~/.wine/drive_c/Program Files (x86)/u-blox/u-center_v20.06.01
 
-Finally we must figure out to which Windows com port our USB to serial adapter corresponds to. Looking at ~/.wine/dosdevices shows that /dev/ttyUSB0 is mapped to com33. 
+Finally we must figure out to which Windows com port our USB to serial adapter corresponds to. Looking at ~/.wine/dosdevices shows that /dev/ttyUSB0 is mapped to com33.
+ 
+![com port](images/dosdevices.png)
+ ublox GPS receivers use 2 different protocols
+
+* the NMEA protocol
+* a proprietary binary protocol, which not only transmits GPS data but also allows to configure the receiver 
+
+As mentioned above, the standard baud rate on the ublox neo 6M is 9600 baud, which is very slow. It takes ~ 600 ms to transmit the batch of NMEA sentences the receiver sends every second. When trying to parse the sentences as they come in real time I see many CRC errors, which may come from the fact that there is simply not enough time left for the data treatment before the next batch comes in.
+
+u-center allows you to change the baud rate (I selected 115200 baud, which I also use to communicate with the ESP32) and to save this change in battery backed up RAM such that it can be recovered when the receiver is restarted after a power down.
+
+Here is a screen dump of the running u-center application: 
