@@ -27,4 +27,10 @@ Here is a photo of the device:
 ## Reading NMEA sentences with the ESP32
 
 Once the connection is made and the UART instantiated all you need is an endless loop to read the UART line by line. This is what you will see if you print the result:
+
 ![NMEA messages](images/gpsdata.png)
+These are sentences of the [NMEA protocol](http://aprs.gids.nl/nmea/). You will need a parser that extracts the relevant information from these messages. It is not too difficult to write such a parser yourself but why do you want to do it if the job has already be done for you? In fact Peter Hinch has a github repository with gps drivers containing all you need:
+
+[https://github.com/peterhinch/micropython-async/tree/master/gps](https://github.com/peterhinch/micropython-async/tree/master/gps)
+
+He uses the NMEA parser from [https://github.com/inmcm/micropyGPS](https://github.com/inmcm/micropyGPS) but adapted it to his asynchronous driver. 
