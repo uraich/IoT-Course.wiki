@@ -33,4 +33,19 @@ These are sentences of the [NMEA protocol](http://aprs.gids.nl/nmea/). You will 
 
 [https://github.com/peterhinch/micropython-async/tree/master/gps](https://github.com/peterhinch/micropython-async/tree/master/gps)
 
-He uses the NMEA parser from [https://github.com/inmcm/micropyGPS](https://github.com/inmcm/micropyGPS) but adapted it to his asynchronous driver. 
+He uses the NMEA parser from [https://github.com/inmcm/micropyGPS](https://github.com/inmcm/micropyGPS) but adapted it to his asynchronous driver.
+ 
+## Connecting the GPS receiver to your PC
+
+In order to read out the GPS receiver from the PC we need a USB to serial converter: 
+![USB to serial adapter](images/usb2serial.png)
+
+Pin no on the USB to serial converter |	Label |	Connection on GPS receiver 
+:-- | :--: | :--: |
+1|DTR|nc
+2|Rx| Tx
+3|Tx| Rx
+4|Vcc|3.3V
+5|CTS| nc
+6|GND| GND
+Gnd | Gnd
