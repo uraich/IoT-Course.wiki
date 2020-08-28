@@ -73,7 +73,7 @@ u-center allows you to change the baud rate (I selected 115200 baud, which I als
 Here is a screen dump of the running u-center application: 
 ![ublox u-center](images/u-center.png)
 
-gpsd
+## gpsd
 
 While u-center is a Windows application and can only be run on Linux through Windows emulation, there is also a GPS suite that runs natively on Linux named gpsd.
 
@@ -84,11 +84,12 @@ Check the gpsd documentation and in particular INSTALL.adoc and build.adoc in th
 Once installed we first make sure that the daemon is not already running:
 
 _systemctl_ _stop_  _gpsd_
+
 _systemctl_ _stop_ _gpsd.socket_
 
 To check that the GPS receiver is sending data we can check with gpscat:
 
-_gpscat -s 115200 /dev/ttyUSB0 _
+_gpscat_ _-s_ _115200_ _/dev/ttyUSB0 _
 
 ![gpscat](images/gpscat.png)
 
